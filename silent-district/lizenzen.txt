@@ -1,0 +1,26 @@
+# Quellen und Lizenzen
+
+## Selbst erzeugt für dieses Projekt
+
+Alle Inhalte entstehen aus Programmcode in diesem Ordner. Es wurden keine fremden Bilder, Modelle, Aufnahmen oder Musikstücke verwendet.
+
+| Inhalt | Erzeuger |
+|---|---|
+| Oberflächen, Schilder, Wolken (`public/assets/*.webp`) | `tools/make_textures.py` |
+| Klänge und Musik (`public/assets/snd/`) | `tools/make_audio.py` |
+| Vorberechnetes Licht und Sichtbarkeit (`light.webp`, `sun.webp`, `bake.json`) | `tools/baker.c` |
+| Stadt, Figuren, Waffen, Hände | `src/level/`, `src/gfx/` |
+
+Orte, Firmen, Waffennamen und das Syndikat sind erfunden.
+
+## Mitgelieferte Fremdbestandteile
+
+| Bestandteil | Verwendung | Lizenz |
+|---|---|---|
+| three.js 0.180.0 | Darstellung, im Spielcode enthalten | MIT |
+| Barlow Semi Condensed | Oberfläche, Schilder | SIL Open Font License 1.1, Text in `public/assets/fonts/OFL-Barlow.txt` |
+| Barlow Condensed, Pacifico, Abril Fatface | nur als Bild in den Schildern | SIL Open Font License 1.1 |
+
+## Nur zur Entwicklung (nicht im Spiel)
+
+Vite, Vitest, esbuild (MIT), TypeScript (Apache 2.0), iwer (MIT), Typdefinitionen von DefinitelyTyped (MIT).

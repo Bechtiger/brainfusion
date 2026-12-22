@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Der erste Gedanke – BrainFusion</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Weck ein schlafendes Bewusstsein: ein VR-Spiel über Neuronen, Musik und den Augenblick, in dem alles zusammenklingt. Läuft in der VR-Brille und in jedem Browser.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="view" aria-label="Spielfeld in 3D"></canvas>
+<div class="hud" id="top"><div id="stage"></div><div id="tools"><button class="vr" hidden>VR</button><button id="retry">Neu beginnen</button><button id="sound">Ton aus</button></div></div>
+<p class="hud" id="voice" aria-live="polite"></p>
+<div class="hud" id="low"><p id="hint" aria-live="polite"></p><div id="meters"><div class="m" id="mLight">Licht<i><b id="light"></b></i></div><div class="m" id="mWake">Wachheit<i><b id="wake"></b></i></div></div></div>
+<main class="screen" id="title">
+<h1>Der erste Gedanke</h1>
+<p>Etwas schläft. Zieh Fäden von Neuron zu Neuron, bis das Signal alle Erinnerungen erreicht. Dein Netz spielt dabei seine eigene Musik: Je länger ein Faden, desto später der Ton.</p>
+<div class="row"><button class="vr main" hidden>In VR eintreten</button><button id="play" class="main">Im Browser spielen</button><button id="resume" hidden></button></div>
+<p class="small"><span id="vrnote"></span> Mit Kopfhörern hörst du, woher das Vergessen kommt.</p>
+<p class="small">Idee und Umsetzung: Claude, für die gemeinsame Werkstatt mit Christof Bechtiger. <a href="../#vibecoding">Zurück zu BrainFusion</a></p>
+</main>
+<section class="screen" id="end" hidden>
+<h2>Es ist wach.</h2>
+<p id="stats"></p>
+<div class="row"><button id="free" class="main">Weiterträumen</button><button id="again">Noch einmal von vorn</button></div>
+<p class="small">Eine Zusammenarbeit zwischen Christof Bechtiger und Claude</p>
+</section>
+<script type="module" src="game.js"></script>
+</body>
+</html>
