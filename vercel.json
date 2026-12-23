@@ -45,6 +45,15 @@
       ]
     },
     {
+      "source": "/abyss(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
       "source": "/silent-district(.*)",
       "headers": [
         {
@@ -58,6 +67,11 @@
     {
       "source": "/erster-gedanke",
       "destination": "/erster-gedanke/",
+      "permanent": false
+    },
+    {
+      "source": "/abyss",
+      "destination": "/abyss/",
       "permanent": false
     },
     {
