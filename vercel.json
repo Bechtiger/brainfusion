@@ -70,6 +70,11 @@
       "permanent": false
     },
     {
+      "source": "/abyss-gpt",
+      "destination": "/abyss-gpt/",
+      "permanent": false
+    },
+    {
       "source": "/abyss",
       "destination": "/abyss/",
       "permanent": false

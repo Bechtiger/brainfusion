@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>ABYSS · Nachhall</title>
+    <link rel="icon" href="data:," />
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        background: #020b13;
+        color: #d9fffa;
+        overflow: hidden;
+        margin: 0;
+        font: 15px monospace;
+      }
+      canvas,
+      #load {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        display: block;
+      }
+      #load {
+        background: radial-gradient(ellipse at 56% 0, #103f4a, #020a12 70%);
+        display: grid;
+        place-content: center;
+        text-align: center;
+      }
+      strong {
+        font-size: clamp(38px, 6vw, 94px);
+        letter-spacing: 0.27em;
+        padding-left: 0.27em;
+      }
+      #status {
+        letter-spacing: 0.15em;
+        color: #6ae0d5;
+        margin: 22px auto;
+      }
+      progress {
+        height: 4px;
+        width: 100%;
+        accent-color: #65ffda;
+      }
+    </style>
+    <script type="module" crossorigin src="./assets/index-CzFEFuT3.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-D0H5mhoS.css">
+  </head>
+  <body>
+    <canvas id="world"></canvas><canvas id="ui"></canvas>
+    <div id="load">
+      <strong>ABYSS</strong>
+      <div id="status">ABTAUCHEN</div>
+      <progress max="100" value="4"></progress>
+    </div>
+  </body>
+</html>
